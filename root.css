@@ -1,0 +1,13 @@
+/*==========================
+   ROOT VARIABLES
+===========================*/
+:root {
+  /*Colors*/
+  --primary-color: #4caf50;
+  --secondary-color: #f44336;
+  --accent-color: #3a075e;
+
+  /*Typography*/
+  --font-heading: "Playfair Display", serif;
+  --font-body: "Open Sans", sans-serif;
+}
