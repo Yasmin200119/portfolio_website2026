@@ -6,6 +6,12 @@
   padding: 0;
   box-sizing: border-box;
 }
+/* =========================
+   BODY SETTINGS
+========================= */
+body {
+  background-color: var(--background-color);
+}
 
 /* =========================
    HEADER
@@ -17,7 +23,7 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 20px;
-  background-color: #ffffff;
+  background-color: var(--background-color);
   box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
 }
 
@@ -25,8 +31,8 @@ header {
    LOGO
 ========================= */
 .logo img {
-  width: 50px;
-  height: 50px;
+  width: 150px;
+  height: auto;
 }
 
 /* =========================
@@ -62,7 +68,9 @@ nav {
 summary.menupunkt {
   display: block;
   padding: 10px;
+  font-family: var(--font-heading);
   color: #333333;
+  font-size: var(--h2-size);
   text-decoration: none;
   transition: color 0.3s;
   text-align: end;
@@ -150,12 +158,12 @@ img {
   /* Mobile menu */
   nav.active .menu {
     display: block;
-    background-color: #ffffff;
+    background-color: #deded0;
     position: absolute;
     top: 90px;
     left: 0;
     width: 100%;
-    /* box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1); */
+    box-shadow: 0 10px 10px rgba(0, 0, 0, 0.1);
     z-index: 1;
   }
 

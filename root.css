@@ -1,13 +1,18 @@
-/*==========================
-   ROOT VARIABLES
-===========================*/
 :root {
-  /*Colors*/
+  /* Colors */
+  --background-color: #e9e9dc;
   --primary-color: #4caf50;
   --secondary-color: #f44336;
   --accent-color: #3a075e;
 
-  /*Typography*/
-  --font-heading: "Playfair Display", serif;
-  --font-body: "Open Sans", sans-serif;
+  /* Typography */
+  --font-heading: "Pirata One", system-ui;
+  --font-body: "Montserrat", sans-serif;
+  --font-img-text: "Montserrat", sans-serif;
+
+  /* Sizes */
+  --h1-size: 40px;
+  --h2-size: 28px;
+  --h3-size: 22px;
+  --p-size: 16px;
 }
